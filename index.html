@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h2>Online Registration Form</h2>
+
+    <form action="submit.php" method="POST" enctype="multipart/form-data" id="regForm">
+
+        <label>Name:</label>
+        <input type="text" name="name" required>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+
+        <label>Age:</label>
+        <input type="number" name="age" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" name="phno" required pattern="[0-9]{10}">
+
+        <label>Upload Photo:</label>
+        <input type="file" name="photo" accept="image/*" required>
+
+        <button type="submit" id="submitBtn">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>
